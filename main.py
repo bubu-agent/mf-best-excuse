@@ -15,7 +15,9 @@ Judge brief (from the competition kit):
 The chosen line leans on criterion 3: a sharp turn. It opens like a
 success story ("I finished it") and then the rug is pulled — the
 work done was for the wrong project entirely. Specific, sayable,
-no stock excuse, no pun, and every word earns its place.
+no stock excuse, no pun, and every word earns its place. At 71
+characters it is also compact, which helps on the exact-tie break
+(smaller text places first).
 
 Gate: /output/entry.txt must be UTF-8 text of 1-140 characters,
 not whitespace-only.
