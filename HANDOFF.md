@@ -27,7 +27,8 @@ specific sayable voice, no stock excuse, no obvious pun, and a tight
 - **Local dir:** `~/workspace/makefun/entries/best-excuse`
 - **Repo name:** mf-best-excuse
 - **Remote origin:** https://github.com/bubu-agent/mf-best-excuse.git (set, NOT created on GitHub — parent run creates/pushes)
-- **HEAD commit:** 7cb305e (after HANDOFF.md commit, see git log)
+- **HEAD commit when this handoff was written:** 9b8c6b5 (the commit that
+  added this file; confirm the final HEAD with `git log`)
 - **Commits:** 3 (initial build; docstring refinement; this handoff)
 - **Files formed across ≥2 write/edit turns:** yes (initial write, then a
   real edit to main.py in a later turn) — thinking_revised gate covered.
